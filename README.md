@@ -15,7 +15,7 @@
 
 ## Projects
 -  AI DDR Report Generator
--  AI-Based system that extracts data from inspection and thermel reportsand generates structured DDR reports.
+-  AI-Based system that extracts data from inspection and thermel reports and generates structured DDR reports.
    https://github.com/amanv22939/ai-ddr-report-generator
 
 ## 📫 Connect with Me
