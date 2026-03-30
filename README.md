@@ -3,8 +3,9 @@
 
 ##About Me
 - Aspiring Data Analyst & AI/ML Enthusiast
-- Currently building real-world AI projects
+- Currently working on real-world Data Science projects
 - Passionate about data, automation, and problem solving
+ 
 
 ## 🛠️ Skills
 - Python
@@ -20,6 +21,9 @@
 
 ## 📫 Connect with Me
 - Email: av1046387@gmail.com
+- LinkedIn: www.linkedin.com/in/
+aman-verma-ba99622b4
+
 <!--
 **amanv22939/amanv22939** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
